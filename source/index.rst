@@ -114,6 +114,7 @@ Nach einem Klick auf die Leiste eröffnen sich Dir dort noch weitere Möglichkei
   clients/index
   clients/client_templates/index
   clients/use_linbo/index
+  clients/windows_driver_profiles/index
   clients/postsync/index
   clients/leoclient2/index
 
